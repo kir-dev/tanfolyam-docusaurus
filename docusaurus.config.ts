@@ -118,6 +118,7 @@ const config: Config = {
           label: 'React',
         },
         { to: '/blog', label: 'Hírek', position: 'left' },
+        { to: '/calendar', label: 'Események', position: 'left' },
         {
           href: 'https://github.com/kir-dev/tanfolyam-docusaurus',
           label: 'GitHub',
