@@ -171,6 +171,10 @@ const config: Config = {
               to: '/blog',
             },
             {
+              label: 'Események',
+              to: '/calendar',
+            },
+            {
               label: 'GitHub org',
               href: 'https://github.com/kir-dev',
             },
