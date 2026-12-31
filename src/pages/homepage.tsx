@@ -1,6 +1,7 @@
 import Link from '@docusaurus/Link';
 import useBaseUrl from '@docusaurus/useBaseUrl';
 import Layout from '@theme/Layout';
+import NearestEvents from '../components/nearestEvents';
 
 const CourseList = [
   {
@@ -44,6 +45,7 @@ export default function HomePage() {
       </header>
 
       <main className='container' style={{ marginTop: '6rem', marginBottom: '6rem' }}>
+        <NearestEvents />
         <div className='row'>
           {CourseList.map((course, idx) => (
             <div key={idx} className='col col--6 margin-bottom--lg'>

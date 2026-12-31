@@ -70,7 +70,19 @@ const config: Config = {
     ],
   ],
 
-  themes: ['@docusaurus/theme-mermaid'],
+  themes: [
+    '@docusaurus/theme-mermaid',
+    [
+      '@easyops-cn/docusaurus-search-local',
+      {
+        hashed: true,
+        language: ['hu', 'en'],
+        indexDocs: true,
+        indexBlog: true,
+        highlightSearchTermsOnTargetPage: true,
+      },
+    ],
+  ],
 
   themeConfig: {
     // Replace with your project's social card
@@ -118,6 +130,7 @@ const config: Config = {
           label: 'React',
         },
         { to: '/blog', label: 'Hírek', position: 'left' },
+        { to: '/calendar', label: 'Események', position: 'left' },
         {
           href: 'https://github.com/kir-dev/tanfolyam-docusaurus',
           label: 'GitHub',
@@ -168,6 +181,10 @@ const config: Config = {
             {
               label: 'Hírek',
               to: '/blog',
+            },
+            {
+              label: 'Események',
+              to: '/calendar',
             },
             {
               label: 'GitHub org',
